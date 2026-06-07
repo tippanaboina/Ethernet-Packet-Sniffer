@@ -1,0 +1,200 @@
+---- packet #1 ----
+Dst MAC: 00:15:5d:85:0b:c2
+Src MAC: 00:15:5d:fe:39:ac
+EtherType: 0x0800
+  Src IP  : 172.24.226.109
+  Dst IP  : 8.8.8.8
+  Protocol: 1
+  ICMP Type: 8  Code: 0
+
+---- packet #2 ----
+Dst MAC: 00:15:5d:fe:39:ac
+Src MAC: 00:15:5d:85:0b:c2
+EtherType: 0x0800
+  Src IP  : 8.8.8.8
+  Dst IP  : 172.24.226.109
+  Protocol: 1
+  ICMP Type: 0  Code: 0
+
+---- packet #3 ----
+Dst MAC: 00:15:5d:85:0b:c2
+Src MAC: 00:15:5d:fe:39:ac
+EtherType: 0x0800
+  Src IP  : 172.24.226.109
+  Dst IP  : 8.8.8.8
+  Protocol: 1
+  ICMP Type: 8  Code: 0
+
+---- packet #4 ----
+Dst MAC: 00:15:5d:fe:39:ac
+Src MAC: 00:15:5d:85:0b:c2
+EtherType: 0x0800
+  Src IP  : 8.8.8.8
+  Dst IP  : 172.24.226.109
+  Protocol: 1
+  ICMP Type: 0  Code: 0
+
+---- packet #5 ----
+Dst MAC: 00:15:5d:85:0b:c2
+Src MAC: 00:15:5d:fe:39:ac
+EtherType: 0x0800
+  Src IP  : 172.24.226.109
+  Dst IP  : 8.8.8.8
+  Protocol: 1
+  ICMP Type: 8  Code: 0
+
+---- packet #6 ----
+Dst MAC: 00:15:5d:fe:39:ac
+Src MAC: 00:15:5d:85:0b:c2
+EtherType: 0x0800
+  Src IP  : 8.8.8.8
+  Dst IP  : 172.24.226.109
+  Protocol: 1
+  ICMP Type: 0  Code: 0
+
+---- packet #7 ----
+Dst MAC: 00:15:5d:85:0b:c2
+Src MAC: 00:15:5d:fe:39:ac
+EtherType: 0x0800
+  Src IP  : 172.24.226.109
+  Dst IP  : 8.8.8.8
+  Protocol: 1
+  ICMP Type: 8  Code: 0
+
+---- packet #8 ----
+Dst MAC: 00:15:5d:fe:39:ac
+Src MAC: 00:15:5d:85:0b:c2
+EtherType: 0x0800
+  Src IP  : 8.8.8.8
+  Dst IP  : 172.24.226.109
+  Protocol: 1
+  ICMP Type: 0  Code: 0
+
+---- packet #9 ----
+Dst MAC: 00:15:5d:85:0b:c2
+Src MAC: 00:15:5d:fe:39:ac
+EtherType: 0x0800
+  Src IP  : 172.24.226.109
+  Dst IP  : 8.8.8.8
+  Protocol: 1
+  ICMP Type: 8  Code: 0
+
+---- packet #10 ----
+Dst MAC: 00:15:5d:fe:39:ac
+Src MAC: 00:15:5d:85:0b:c2
+EtherType: 0x0800
+  Src IP  : 8.8.8.8
+  Dst IP  : 172.24.226.109
+  Protocol: 1
+  ICMP Type: 0  Code: 0
+
+---- packet #11 ----
+Dst MAC: 00:15:5d:85:0b:c2
+Src MAC: 00:15:5d:fe:39:ac
+EtherType: 0x0800
+  Src IP  : 172.24.226.109
+  Dst IP  : 104.20.23.154
+  Protocol: 6
+  TCP  Src Port: 33104  Dst Port: 80  Flags: SYN 
+
+---- packet #12 ----
+Dst MAC: 00:15:5d:fe:39:ac
+Src MAC: 00:15:5d:85:0b:c2
+EtherType: 0x0800
+  Src IP  : 104.20.23.154
+  Dst IP  : 172.24.226.109
+  Protocol: 6
+  TCP  Src Port: 80  Dst Port: 33104  Flags: SYN ACK 
+
+---- packet #13 ----
+Dst MAC: 00:15:5d:85:0b:c2
+Src MAC: 00:15:5d:fe:39:ac
+EtherType: 0x0800
+  Src IP  : 172.24.226.109
+  Dst IP  : 104.20.23.154
+  Protocol: 6
+  TCP  Src Port: 33104  Dst Port: 80  Flags: ACK 
+
+---- packet #14 ----
+Dst MAC: 00:15:5d:85:0b:c2
+Src MAC: 00:15:5d:fe:39:ac
+EtherType: 0x0800
+  Src IP  : 172.24.226.109
+  Dst IP  : 104.20.23.154
+  Protocol: 6
+  TCP  Src Port: 33104  Dst Port: 80  Flags: ACK 
+
+---- packet #15 ----
+Dst MAC: 00:15:5d:fe:39:ac
+Src MAC: 00:15:5d:85:0b:c2
+EtherType: 0x0800
+  Src IP  : 104.20.23.154
+  Dst IP  : 172.24.226.109
+  Protocol: 6
+  TCP  Src Port: 80  Dst Port: 33104  Flags: ACK 
+
+---- packet #16 ----
+Dst MAC: 00:15:5d:fe:39:ac
+Src MAC: 00:15:5d:85:0b:c2
+EtherType: 0x0800
+  Src IP  : 104.20.23.154
+  Dst IP  : 172.24.226.109
+  Protocol: 6
+  TCP  Src Port: 80  Dst Port: 33104  Flags: ACK 
+
+---- packet #17 ----
+Dst MAC: 00:15:5d:fe:39:ac
+Src MAC: 00:15:5d:85:0b:c2
+EtherType: 0x0800
+  Src IP  : 104.20.23.154
+  Dst IP  : 172.24.226.109
+  Protocol: 6
+  TCP  Src Port: 80  Dst Port: 33104  Flags: ACK 
+
+---- packet #18 ----
+Dst MAC: 00:15:5d:85:0b:c2
+Src MAC: 00:15:5d:fe:39:ac
+EtherType: 0x0800
+  Src IP  : 172.24.226.109
+  Dst IP  : 104.20.23.154
+  Protocol: 6
+  TCP  Src Port: 33104  Dst Port: 80  Flags: ACK 
+
+---- packet #19 ----
+Dst MAC: 00:15:5d:85:0b:c2
+Src MAC: 00:15:5d:fe:39:ac
+EtherType: 0x0800
+  Src IP  : 172.24.226.109
+  Dst IP  : 104.20.23.154
+  Protocol: 6
+  TCP  Src Port: 33104  Dst Port: 80  Flags: ACK 
+
+---- packet #20 ----
+Dst MAC: 00:15:5d:85:0b:c2
+Src MAC: 00:15:5d:fe:39:ac
+EtherType: 0x0800
+  Src IP  : 172.24.226.109
+  Dst IP  : 104.20.23.154
+  Protocol: 6
+  TCP  Src Port: 33104  Dst Port: 80  Flags: ACK FIN 
+
+---- packet #21 ----
+Dst MAC: 00:15:5d:fe:39:ac
+Src MAC: 00:15:5d:85:0b:c2
+EtherType: 0x0800
+  Src IP  : 104.20.23.154
+  Dst IP  : 172.24.226.109
+  Protocol: 6
+  TCP  Src Port: 80  Dst Port: 33104 
+[stats] decoded=22 pushed=22 dropped=0
+ Flags: ACK FIN 
+
+---- packet #22 ----
+Dst MAC: 00:15:5d:85:0b:c2
+Src MAC: 00:15:5d:fe:39:ac
+EtherType: 0x0800
+  Src IP  : 172.24.226.109
+  Dst IP  : 104.20.23.154
+  Protocol: 6
+  TCP  Src Port: 33104  Dst Port: 80  Flags: ACK 
+
